@@ -1,4 +1,5 @@
-// Builds Velara Bay once from a seed — avenue/street grid, per-block towers and shops, the downtown towers, plaza and parking, the north beach and pier — and exposes the road, lane and collider queries the rest of the simulation asks it for.
+// Builds Velara Bay once from a seed, then exposes the road, lane and collider queries the rest
+// of the simulation asks it for.
 
 import { CITY, DOWNTOWN, NEON_NAMES, PALETTE, PLACES, TRAFFIC, WORLD } from '../core/config.js';
 import { clamp, hash01 } from '../core/math.js';

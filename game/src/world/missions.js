@@ -1,6 +1,5 @@
-// The story: five jobs from Doc Vela, each with a brief, objectives, a marker and a cash reward,
-// plus the two things to do between them — collect the drops left around the city and run the
-// depot's courier delivery. Markers, prompts and the objective line all come from here.
+// The story: five jobs from Doc Vela, plus the city drops and the depot courier run between them.
+// Markers, prompts and the objective line all come from here.
 
 import { ECON, PALETTE, PLACES, WORLD } from '../core/config.js';
 import { clamp, dist } from '../core/math.js';
@@ -454,7 +453,7 @@ export function interactionPrompt(state) {
   return null;
 }
 
-/** E: talk, start a job, take a car, step out — in that order of importance. */
+/** E: talk, start a job, take a car, step out, in that order of importance. */
 export function handleUse(state) {
   const m = state.missions;
   if (m.dialogue) { advanceDialogue(state); return true; }

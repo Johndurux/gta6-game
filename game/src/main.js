@@ -16,7 +16,7 @@ const MAX_FRAME = 0.25;
 const canvas = document.getElementById('game');
 const status = document.getElementById('status');
 
-// ---- Three.js setup (shared the canvas element) ----
+// Three.js draws into the same canvas as the 2D fallback.
 let threeRenderer = null;
 let threeCamera = null;
 let threeScene = null;
@@ -107,7 +107,6 @@ try {
   // Three.js not available; threeRenderer stays null and we fall back to 2D only
 }
 
-// ---- End Three.js setup ----
 
 const renderer = createRenderer(canvas);
 renderer.resize();

@@ -124,8 +124,7 @@ export function buildCityMeshes(rng, cityData, foamTime) {
     }
   }
 
-  // Downtown district: taller towers, plaza with fountain (already in cityData),
-  // billboards, parking, palms — we add Three.js versions here
+  // Downtown district: towers, plaza, billboards, parking and palms get their Three.js versions here
   if (DOWNTOWN && DOWNTOWN.blocks) {
     for (const db of DOWNTOWN.blocks) {
       const height = 120 + Math.random() * 250;

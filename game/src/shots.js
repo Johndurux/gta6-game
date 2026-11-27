@@ -287,9 +287,8 @@ function stageBeach(state) {
   frameCamera(state, 60, -156, 0.95);
 }
 /**
- * Shot 2: the title card. It sits over a live downtown evening — traffic both ways, headlights,
- * a cruiser on the blocks and the crowd on the pavements — so the name, the one-line hook, the
- * control list and PRESS START are all on screen over the city they belong to.
+ * Shot 2: the title card over a live downtown evening, so the name, hook, controls and
+ * PRESS START sit on the city they belong to.
  */
 function stageTitle(state) {
   const city = state.city;
@@ -428,9 +427,8 @@ function stageFoot(state) {
 }
 
 /**
- * Shot 3, the pursuit: three stars lit and three cruisers on him down a downtown avenue at night —
- * two on his bumper in his own lane and one running alongside in the oncoming lane, every light bar
- * turning. Civilians shunted onto the pavement, smoke off a wreck, rubber down the whole block.
+ * Shot 3, the pursuit: three stars lit, three cruisers on him down a downtown avenue, one
+ * alongside in the oncoming lane, every light bar turning.
  */
 function stagePursuit(state) {
   const city = state.city;
